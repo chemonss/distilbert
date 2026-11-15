@@ -1,0 +1,5 @@
+seq_length,threads,batch_size,warmup,repeats,fp32_mean_ms,fp32_median_ms,fp32_p95_ms,int8_mean_ms,int8_median_ms,int8_p95_ms,mean_speedup_x,max_abs_logit_delta_synthetic,same_pred_synthetic,fp32_tensor_storage_MiB,int8_tensor_storage_MiB,quantized_linear_modules
+32,8,1,15,50,28.588,27.36,34.174,25.309,24.916,28.826,1.13,0.021972,True,255.41,132.22,38
+64,8,1,15,50,36.036,33.915,44.038,32.536,31.999,37.514,1.108,1.887111,False,255.41,132.22,38
+128,8,1,15,50,66.451,66.96,79.262,61.164,60.043,67.691,1.086,0.36815,True,255.41,132.22,38
+256,8,1,15,50,111.123,110.524,118.998,94.994,94.174,100.44,1.17,0.332708,True,255.41,132.22,38

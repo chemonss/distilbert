@@ -1,0 +1,10 @@
+{
+  "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "pytorch": "2.14.1+cpu",
+  "threads": 8,
+  "warmup": 15,
+  "repeats": 50,
+  "method": "Dynamic INT8 quantization of torch.nn.Linear; CPU",
+  "benchmark_scope": "model forward only; synthetic token IDs; no tokenizer",
+  "quality_caveat": "Logit agreement on synthetic data is NOT accuracy on SST-2."
+}

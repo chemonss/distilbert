@@ -1,0 +1,10 @@
+{
+  "timestamp_local": "2026-11-15T18:43:57.208625+03:00",
+  "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "python": "3.10.11",
+  "torch": "2.14.1+cpu",
+  "threads": 16,
+  "benchmark_method": "CPU inference_mode, FP32, synthetic input IDs, no tokenization"
+}

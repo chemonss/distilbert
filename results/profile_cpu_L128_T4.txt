@@ -1,0 +1,35 @@
+-----------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                 Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg       CPU Mem  Self CPU Mem    # of Calls  
+-----------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                          aten::addmm        82.41%      89.549ms        84.22%      91.519ms       2.408ms      20.25 MB      20.25 MB            38  
+                               distilbert_forward_cpu         6.03%       6.556ms       100.00%     108.664ms     108.664ms           0 B     -42.01 MB             1  
+    aten::_scaled_dot_product_flash_attention_for_cpu         3.48%       3.778ms         3.77%       4.094ms     682.283us       2.29 MB    -582.00 KB             6  
+                                           aten::gelu         1.61%       1.755ms         1.61%       1.755ms     292.433us       9.00 MB       9.00 MB             6  
+                                          aten::copy_         1.47%       1.595ms         1.47%       1.595ms      41.963us           0 B           0 B            38  
+                                         aten::linear         1.05%       1.140ms        86.07%      93.526ms       2.461ms      20.25 MB           0 B            38  
+                                            aten::add         0.83%     902.400us         0.83%     902.400us      69.415us       4.88 MB       4.88 MB            13  
+                              aten::native_layer_norm         0.66%     716.900us         0.79%     861.100us      66.238us       4.89 MB           0 B            13  
+                                      aten::transpose         0.42%     459.100us         0.58%     626.300us       6.391us           0 B           0 B            98  
+                                           aten::view         0.37%     401.900us         0.37%     401.900us       3.190us           0 B           0 B           126  
+                                              aten::t         0.30%     323.300us         0.53%     571.900us      15.050us           0 B           0 B            38  
+                                         aten::expand         0.29%     316.900us         0.32%     346.700us       9.124us           0 B           0 B            38  
+                                     aten::as_strided         0.20%     217.500us         0.20%     217.500us       1.521us           0 B           0 B           143  
+                                   aten::index_select         0.19%     206.400us         0.25%     269.100us     134.550us     768.00 KB     768.00 KB             2  
+                                          aten::empty         0.15%     159.200us         0.15%     159.200us       2.698us       5.49 MB       5.49 MB            59  
+                                      aten::embedding         0.09%      96.500us         0.38%     410.600us     205.300us     768.00 KB           0 B             2  
+                                     aten::layer_norm         0.09%      93.000us         0.88%     954.100us      73.392us       4.88 MB     -13.00 KB            13  
+                   aten::scaled_dot_product_attention         0.08%      84.900us         3.85%       4.179ms     696.433us       2.25 MB     -36.00 KB             6  
+                                  aten::empty_strided         0.06%      69.900us         0.06%      69.900us      11.650us       2.25 MB       2.25 MB             6  
+                                         aten::select         0.04%      45.300us         0.06%      61.600us      12.320us           0 B           0 B             5  
+                                     aten::empty_like         0.03%      36.600us         0.10%     106.500us      17.750us       2.25 MB           0 B             6  
+                                   aten::resolve_conj         0.03%      28.600us         0.03%      28.600us       0.376us           0 B           0 B            76  
+                                            aten::all         0.02%      26.000us         0.03%      29.900us      29.900us           1 B           1 B             1  
+                                        aten::reshape         0.02%      23.400us         0.04%      41.700us      20.850us           0 B           0 B             2  
+                                             aten::eq         0.02%      21.000us         0.02%      21.000us      21.000us         128 B         128 B             1  
+                                          aten::slice         0.01%      15.300us         0.02%      17.100us      17.100us           0 B           0 B             1  
+                                      aten::clamp_min         0.01%      14.000us         0.01%      14.000us      14.000us       3.00 KB       3.00 KB             1  
+                                     aten::is_nonzero         0.01%      11.200us         0.02%      17.100us      17.100us           0 B           0 B             1  
+                                        aten::dropout         0.01%      10.100us         0.01%      10.100us       1.263us           0 B           0 B             8  
+                                           aten::relu         0.01%       5.600us         0.02%      19.600us      19.600us       3.00 KB           0 B             1  
+-----------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 108.664ms

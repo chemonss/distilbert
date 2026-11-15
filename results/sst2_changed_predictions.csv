@@ -1,0 +1,31 @@
+idx,sentence,label,fp32_prediction,int8_prediction
+20,"pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins . ",0,0,1
+21,the iditarod lasts for days - this just felt like it did . ,0,0,1
+33,"if the movie succeeds in instilling a wary sense of ` there but for the grace of god , ' it is far too self-conscious to draw you deeply into its world . ",0,0,1
+64,"the script kicks in , and mr. hartley 's distended pace and foot-dragging rhythms follow . ",0,1,0
+107,what the director ca n't do is make either of val kilmer 's two personas interesting or worth caring about . ,0,1,0
+122,old-form moviemaking at its best . ,1,1,0
+178,it made me want to wrench my eyes out of my head and toss them at the screen . ,0,0,1
+213,"this time mr. burns is trying something in the martin scorsese street-realist mode , but his self-regarding sentimentality trips him up again . ",0,1,0
+218,"all that 's missing is the spontaneity , originality and delight . ",0,0,1
+267,"it 's played in the most straight-faced fashion , with little humor to lighten things up . ",0,0,1
+301,"the x potion gives the quickly named blossom , bubbles and buttercup supernatural powers that include extraordinary strength and laser-beam eyes , which unfortunately do n't enable them to discern flimsy screenplays . ",0,0,1
+385,"while the resident evil games may have set new standards for thrills , suspense , and gore for video games , the movie really only succeeds in the third of these . ",0,0,1
+399,"if director michael dowse only superficially understands his characters , he does n't hold them in contempt . ",0,1,0
+440,"this is wild surreal stuff , but brilliant and the camera just kind of sits there and lets you look at this and its like you 're going from one room to the next and none of them have any relation to the other . ",1,0,1
+448,"something akin to a japanese alice through the looking glass , except that it seems to take itself far more seriously . ",1,1,0
+496,"it 's about following your dreams , no matter what your parents think . ",1,0,1
+509,a movie that successfully crushes a best selling novel into a timeframe that mandates that you avoid the godzilla sized soda . ,1,1,0
+513,"care deftly captures the wonder and menace of growing up , but he never really embraces the joy of fuhrman 's destructive escapism or the grace-in-rebellion found by his characters . ",0,0,1
+546,"on the heels of the ring comes a similarly morose and humorless horror movie that , although flawed , is to be commended for its straight-ahead approach to creepiness . ",1,0,1
+580,"it takes a certain kind of horror movie to qualify as ` worse than expected , ' but ghost ship somehow manages to do exactly that . ",0,0,1
+601,fancy a real downer ? ,0,0,1
+643,"the jabs it employs are short , carefully placed and dead-center . ",1,1,0
+667,"good film , but very glum . ",1,0,1
+683,true tale of courage -- and complicity -- at auschwitz is a harrowing drama that tries to tell of the unspeakable . ,1,0,1
+700,"is the time really ripe for a warmed-over james bond adventure , with a village idiot as the 007 clone ? ",0,0,1
+702,"the reality of the new live-action pinocchio he directed , cowrote and starred in borders on the grotesque . ",0,1,0
+733,"the man from elysian fields is a cold , bliss-less work that groans along thinking itself some important comment on how life throws us some beguiling curves . ",0,0,1
+862,"it 's inoffensive , cheerful , built to inspire the young people , set to an unending soundtrack of beach party pop numbers and aside from its remarkable camerawork and awesome scenery , it 's about as exciting as a sunburn . ",0,0,1
+863,"while it 's genuinely cool to hear characters talk about early rap records ( sugar hill gang , etc. ) , the constant referencing of hip-hop arcana can alienate even the savviest audiences . ",0,0,1
+871,"looking aristocratic , luminous yet careworn in jane hamilton 's exemplary costumes , rampling gives a performance that could not be improved upon . ' ",1,0,1

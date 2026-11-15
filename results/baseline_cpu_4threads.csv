@@ -1,0 +1,5 @@
+model,device,precision,batch_size,threads,seq_length,warmup,repeats,latency_mean_ms,latency_median_ms,latency_p95_ms,estimated_fps_from_mean
+distilbert/distilbert-base-uncased-finetuned-sst-2-english,cpu,fp32,1,4,32,15,50,28.868,28.443,30.789,34.64
+distilbert/distilbert-base-uncased-finetuned-sst-2-english,cpu,fp32,1,4,64,15,50,38.642,37.98,41.139,25.88
+distilbert/distilbert-base-uncased-finetuned-sst-2-english,cpu,fp32,1,4,128,15,50,67.252,66.782,70.438,14.87
+distilbert/distilbert-base-uncased-finetuned-sst-2-english,cpu,fp32,1,4,256,15,50,128.885,127.914,135.124,7.76
