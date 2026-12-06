@@ -60,5 +60,3 @@ py -3.11 -m venv .venv
 - [Конфигурация DistilBERT](https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/blob/main/config.json)
 - [Документация torch.profiler](https://docs.pytorch.org/docs/stable/profiler.html)
 - [Установка PyTorch](https://pytorch.org/get-started/locally/)
-
-Все результаты замеров и выводы о bottleneck заполняются **после запуска**; числа не следует выдумывать.
