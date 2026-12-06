@@ -1,4 +1,4 @@
-# ДЗ №1 — Анализ производительности DistilBERT на CPU
+# ДЗ №1-2. Анализ производительности DistilBERT на CPU
 
 **Модель:** `distilbert/distilbert-base-uncased-finetuned-sst-2-english`  
 **Задача:** бинарная классификация тональности англоязычных отзывов о фильмах (SST-2)  
